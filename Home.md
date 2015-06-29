@@ -1,5 +1,5 @@
 # Welcome to the HelloWorld wiki!
 
-## What is HelloWorld?
-
-## Why HelloWorld?
+```python
+print 'Hello, World!'
+```
